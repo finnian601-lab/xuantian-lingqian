@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+docs/index.html -diff linguist-generated=true
+src/data/stars.js linguist-generated=true
