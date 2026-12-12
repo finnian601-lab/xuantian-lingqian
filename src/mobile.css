@@ -1,0 +1,134 @@
+/* A touch composition of the same space. Desktop camera and typography stay intact. */
+#read-card-anchor{display:none}
+.mobile-label{display:none}
+@media(max-width:700px),(max-height:500px) and (max-width:1000px){
+  :root{--mobile-edge:24px;--mobile-top:max(76px,calc(env(safe-area-inset-top) + 60px));--mobile-bottom:max(20px,env(safe-area-inset-bottom));--read-card-height:clamp(106px,18dvh,148px)}
+  html,body{height:100%;overscroll-behavior:none}
+  #experience{height:100%;height:100dvh;min-height:0;touch-action:pan-y pinch-zoom}
+  #experience.look-mode{touch-action:pinch-zoom}
+  .oracle-card{touch-action:pan-y pinch-zoom}
+  button:not(.oracle-card),summary,a{touch-action:manipulation}
+  .masthead{top:max(12px,env(safe-area-inset-top));left:max(var(--mobile-edge),env(safe-area-inset-left));right:max(var(--mobile-edge),env(safe-area-inset-right));min-height:44px;gap:12px;align-items:center}
+  .identity{flex-shrink:0}.identity h1{font-size:19px;letter-spacing:.14em}.identity p{display:none}
+  .masthead nav{gap:8px;padding:0;font-size:14px;letter-spacing:0;align-items:center}
+  .masthead nav button{min-width:44px;min-height:44px;padding:10px 4px}
+  .desktop-label{display:none}.mobile-label{display:inline}
+  #attunement{inset:var(--mobile-top) var(--mobile-edge) var(--mobile-bottom);display:flex;flex-direction:column;gap:22px}
+  #sacred-image{position:relative;left:auto;top:auto;transform:none;height:auto;width:100%;max-width:none;aspect-ratio:auto;flex:1;min-height:0;opacity:.92;transition:opacity .6s ease}
+  #deity{height:calc(100% - 66px);width:100%;object-fit:contain}
+  #deity-name{font-size:17px;letter-spacing:.08em;line-height:1.7;margin-top:12px;max-width:100%}
+  #deity-name span+span{font-size:12px;letter-spacing:.01em;margin-top:5px;white-space:normal;text-wrap:balance}
+  #focus-guide{position:static;transform:none;width:100%;flex:none;top:auto;left:auto}
+  #focus-guide p{font-size:17px;line-height:1.8;letter-spacing:.1em}
+  #focus-guide p+p{font-size:14px;line-height:1.9;letter-spacing:.02em;margin-top:4px}
+  .question-reference{display:flex;gap:0 12px;margin-top:12px}
+  #focus-guide .question-categories{font-size:13px;letter-spacing:.01em;line-height:1.9;margin:0}
+  .question-reference .quiet-link{font-size:14px;min-height:44px;padding:10px 6px;border-color:transparent}
+  #focus-guide .primary-action{font-size:18px;min-height:48px;min-width:144px;padding:10px 18px;margin-top:8px}
+  #experience[data-preparation="ritual"] #attunement{opacity:0;visibility:hidden;pointer-events:none}
+  #preparation{inset:var(--mobile-top) var(--mobile-edge) var(--mobile-bottom);width:auto;margin:0}
+  #preparation .ritual-scroll{font-size:18px;line-height:2;letter-spacing:.035em;padding:10px 4px 30px 0;touch-action:pan-y pinch-zoom;-webkit-overflow-scrolling:touch}
+  #preparation .ritual-section h3{font-size:18px;line-height:1.8;letter-spacing:.12em;margin-bottom:16px}
+  #preparation .ritual-section+.ritual-section{margin-top:28px;padding-top:24px}
+  #preparation .ritual-preface{font-size:16px}
+  #preparation .preparation-actions{padding-top:12px}
+  .ritual-help{font-size:13px;line-height:1.7;margin-bottom:7px}
+  .ritual-controls{gap:20px;align-items:center}
+  .ritual-controls .text-action{font-size:15px;min-height:48px;padding:10px 0;margin:0}
+  .ritual-controls .primary-action{font-size:18px;min-height:48px;padding:10px 6px}
+  .footer{left:var(--mobile-edge);right:var(--mobile-edge);bottom:var(--mobile-bottom);display:flex;flex-direction:column;align-items:center;gap:14px}
+  .footer #hint{font-size:14px;letter-spacing:.06em;line-height:1.8;padding:0;margin:0;text-align:center}
+  .footer #reshuffle{font-size:14px;min-height:44px;padding:10px 12px;align-self:center;color:#8fa2ab}
+  .edge-guide{display:none}
+  #sky-controls{left:var(--mobile-edge);right:var(--mobile-edge);bottom:calc(var(--mobile-bottom) + 70px);gap:10px 24px;justify-content:center;flex-wrap:wrap;font-size:14px}
+  #sky-controls p{font-size:17px;width:100%;text-align:center;margin:0}
+  #sky-controls button{min-height:44px}
+  #read-card-anchor{display:block;position:absolute;pointer-events:none;visibility:hidden;left:var(--mobile-edge);top:calc(var(--mobile-top) + 16px);height:var(--read-card-height);width:calc(var(--read-card-height)*.590909)}
+  #reading{left:var(--mobile-edge);right:var(--mobile-edge);top:var(--mobile-top);bottom:var(--mobile-bottom);width:auto;height:auto;max-height:none;padding:0}
+  .reading-heading{height:calc(var(--read-card-height) + 32px);padding:16px 0 16px calc(var(--read-card-height)*.590909 + 22px);display:flex;flex-direction:column;justify-content:center;flex-shrink:0}
+  #reading #reading-number{font-size:13px;line-height:1.8;letter-spacing:.08em;margin-bottom:8px}
+  #reading h2{font-size:28px;line-height:1.5;letter-spacing:.13em}
+  #reading-scroll{touch-action:pan-y pinch-zoom;-webkit-overflow-scrolling:touch}
+  #reading-content{padding:20px 0 24px}
+  #reading .reading-label{font-size:14px;margin-bottom:12px}
+  #reading .poem{font-size:22px;line-height:1.85;letter-spacing:.1em;margin-bottom:22px}
+  #reading .reading-guide{font-size:14px;line-height:1.9;margin-bottom:12px}
+  .reading-topics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px 12px;margin-bottom:16px}
+  .reading-topics button{font-size:16px;min-height:44px;padding:10px 0;text-align:left}
+  #reading-topic{padding:4px 0 22px}
+  #reading-topic .category-poem{font-size:21px;line-height:1.85;letter-spacing:.08em}
+  #reading details{padding:0}
+  #reading summary{font-size:16px;min-height:50px;padding:14px 0;line-height:1.5}
+  #reading .original-explanation>p{font-size:17px;line-height:2;margin:8px 0 24px}
+  .word-notes dl{margin:10px 0 24px}.word-notes dt,.word-notes dd{font-size:16px}
+  .reading-actions{padding-top:10px;gap:20px}
+  .reading-actions .quiet-link{font-size:14px;min-height:48px;padding:12px 0;border:0}
+  #reading #finish{min-height:48px;font-size:18px;padding:10px 6px;margin:0}
+  #ending{top:var(--mobile-top);left:var(--mobile-edge);right:var(--mobile-edge);width:auto;padding:18px 0 0;border:0}
+  #ending .eyebrow,#ending h2,#ending-number{margin-left:calc(var(--read-card-height)*.590909 + 22px)}
+  #ending .eyebrow{font-size:13px;margin-bottom:10px}#ending h2{font-size:27px;margin-bottom:10px}#ending-number{font-size:14px;line-height:1.8}
+  .ending-actions{margin-top:64px;padding-top:24px;border-top:1px solid #b3a58036;justify-content:space-between;gap:20px;align-items:center}
+  .ending-actions .primary-action{font-size:18px;min-height:48px;padding:10px 6px}.ending-actions .text-action{font-size:15px;min-height:48px;padding:12px 0;margin:0}
+  #storage-note,#render-note{left:var(--mobile-edge);right:var(--mobile-edge);bottom:calc(var(--mobile-bottom) + 65px);max-width:none;font-size:12px}
+  dialog,#category-dialog{width:calc(100% - 32px);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 32px);padding:20px 22px;overflow-y:auto;overscroll-behavior:contain}
+  .dialog-head{position:sticky;top:-20px;z-index:1;background:#101d28;padding:4px 0 8px;align-items:center}
+  .dialog-head .eyebrow{margin:0}#source-close,#category-close{min-height:44px;min-width:44px;padding:10px 0;font-size:14px}
+  dialog h2{font-size:24px;margin:12px 0 20px}dialog p{font-size:16px;line-height:1.9}dialog summary{padding:12px 0;min-height:44px}
+  #category-content>div{grid-template-columns:3em 1fr;gap:14px}#category-content dt,#category-content dd{font-size:16px}
+  .source-links{gap:8px 18px;margin:14px 0}.source-links a{min-height:44px;padding:10px 0;font-size:14px}
+}
+@media(max-width:700px) and (max-height:700px){
+  :root{--mobile-top:max(68px,calc(env(safe-area-inset-top) + 56px));--mobile-bottom:max(14px,env(safe-area-inset-bottom));--mobile-edge:20px}
+  #attunement{gap:14px}#deity{height:calc(100% - 62px)}#deity-name{font-size:16px;margin-top:8px}
+  #focus-guide .question-reference{margin-top:8px}#focus-guide .primary-action{margin-top:4px}
+  #reading .poem{font-size:21px;line-height:1.8}
+}
+@media(max-width:360px){
+  :root{--mobile-edge:18px}.identity h1{font-size:18px}.masthead{gap:4px}.masthead nav{gap:2px;font-size:13px}
+  #reading h2{font-size:25px}.reading-heading{padding-left:calc(var(--read-card-height)*.590909 + 16px)}
+  #focus-guide p+p{font-size:13px}#focus-guide .question-categories{font-size:12px}
+}
+@media(max-height:500px) and (min-width:501px) and (max-width:1000px){
+  :root{--mobile-top:max(64px,calc(env(safe-area-inset-top) + 52px));--mobile-edge:28px;--mobile-bottom:max(16px,env(safe-area-inset-bottom));--read-card-height:clamp(130px,56dvh,240px)}
+  #attunement{flex-direction:row;gap:40px;align-items:stretch;left:max(40px,env(safe-area-inset-left));right:max(40px,env(safe-area-inset-right))}
+  #sacred-image{width:44%;height:100%;flex:none}#deity-name{font-size:14px}#deity-name span+span{font-size:11px;max-width:280px;white-space:normal}
+  #focus-guide{width:auto;flex:1;align-self:center}#focus-guide p{font-size:17px}#focus-guide p+p{font-size:14px}
+  #preparation{left:max(40px,env(safe-area-inset-left));right:max(40px,env(safe-area-inset-right))}
+  #preparation .ritual-scroll{font-size:18px;line-height:1.9}.preparation-actions .ritual-help{display:none}
+  #read-card-anchor{left:calc(23% - var(--read-card-height)*.2954545);top:calc(50% - var(--read-card-height)*.5 + 16px)}
+  #reading{left:46%;right:max(28px,env(safe-area-inset-right))}
+  .reading-heading{height:auto;padding:0 0 10px}#reading #reading-number{font-size:12px;margin-bottom:3px}#reading h2{font-size:25px}
+  #reading-content{padding-top:14px}#reading .poem{font-size:20px;line-height:1.75}#reading-topic{padding-bottom:16px}#reading-topic .category-poem{font-size:20px;line-height:1.7}.reading-actions{padding-top:6px}
+  #ending{left:46%;right:28px;padding-top:12px}#ending .eyebrow,#ending h2,#ending-number{margin-left:0}.ending-actions{margin-top:22px;padding-top:14px}
+  .footer{bottom:var(--mobile-bottom);flex-direction:row;justify-content:center;gap:28px}
+  #sky-controls{bottom:calc(var(--mobile-bottom) + 48px);gap:10px 24px}#sky-controls p{width:auto}
+}
+
+/* A new reading starts at the beginning, independently of the previous scroll anchor. */
+#reading-scroll,.ritual-scroll,dialog{overflow-anchor:none}
+.last-invocation{display:block}
+.ritual-phrase,.invocations>span{display:inline-block;max-width:100%;vertical-align:top}
+.invocations{display:block;text-wrap:balance}
+#reading summary small{font-size:14px;letter-spacing:.05em;color:#c8b384;margin-left:1.2em}
+.original-explanation mark{background:none;color:#ebd193;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#af965966}
+#reading-topic:not([hidden]){display:block}
+#experience .oracle-card.selected .card-turn{transition:none;transform:rotateY(var(--reveal-angle,180deg))}
+#experience .oracle-card.selected .card-turn>span{transition:none}
+#experience .oracle-card:focus-visible{outline:2px solid #e8cf91;outline-offset:5px}
+#experience #render-note{left:4%;right:4%;top:calc(15% + env(safe-area-inset-top));bottom:auto;max-width:none;text-align:center;pointer-events:none;margin:0;font-size:14px}
+#experience:not(.browsing) #render-note,#experience.look-mode #render-note,#experience.reviewing-prayer #render-note{display:none}
+#experience #storage-note{position:static;flex:none;color:#dfc99f;margin:4px 0;line-height:1.6;font-size:14px;max-width:100%}
+@media(max-height:500px) and (min-width:501px) and (max-width:1000px){
+  #reading-topic:not([hidden]){display:flex;gap:14px}
+  #reading-topic h3{writing-mode:vertical-rl;margin:5px 0 0;align-self:flex-start}
+  #experience #render-note{top:23%}
+}
+@media(min-width:701px) and (max-height:580px){
+  #experience[data-preparation="contemplating"] #focus-guide{top:auto;bottom:12px}
+  #experience[data-preparation="contemplating"] #sacred-image{height:calc(100% - 240px);top:62px}
+  #focus-guide p+p{margin-top:2px}
+  #focus-guide .primary-action{margin-top:6px}
+}
+@media(max-height:500px) and (min-width:701px) and (max-width:1000px){
+  #experience[data-preparation="contemplating"] #sacred-image{top:auto;height:100%}
+}

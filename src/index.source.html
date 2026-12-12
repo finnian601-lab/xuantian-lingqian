@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>玄天上帝感应灵签</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="space.css">
+  <link rel="stylesheet" href="material.css">
+  <link rel="stylesheet" href="flow.css">
+  <link rel="stylesheet" href="preparation.css">
+  <link rel="stylesheet" href="reading.css">
+  <link rel="stylesheet" href="mobile.css">
+  <script src="data/stars.js" defer></script>
+  <script src="core.js" defer></script>
+  <script src="space.js" defer></script>
+  <script src="content.js" defer></script>
+  <script src="reading-support.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="material.bundle.js" defer></script>
+</head>
+<body>
+  <main id="experience" class="preparing" data-preparation="contemplating" aria-label="真实星空中的选牌空间">
+    <canvas id="sky" aria-label="依据 XHIP 星表绘制的固定参考星空"></canvas>
+    <canvas id="matter" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <header class="masthead">
+      <div class="identity"><p>玄天上帝</p><h1>感應靈籤</h1><span class="hairline" aria-hidden="true"></span></div>
+      <nav aria-label="画面选项">
+        <button id="preparation-open" type="button" hidden><span class="desktop-label">回看祈籤文</span><span class="mobile-label">祝禱文</span></button>
+        <button id="sky-mode" type="button" aria-pressed="false" hidden>環顧四周</button>
+        <button id="source-open" type="button">關於</button>
+      </nav>
+    </header>
+    <section id="attunement" aria-label="存思宝像">
+      <figure id="sacred-image">
+        <img id="deity" src="assets/xuantian-selected-gold-local-edit.png" alt="玄天上帝金线坐像。" draggable="false">
+        <figcaption id="deity-name"><span>北極鎮天真武玄天上帝</span><span>玉虛師相金闕化身蕩魔永鎮終劫濟苦天尊</span></figcaption>
+      </figure>
+      <div id="focus-guide">
+        <p>清靜身心，存思寶像。</p>
+        <p>心念所求之事，安定後開始祝禱。</p>
+        <div class="question-reference"><p class="question-categories" aria-label="可参考签本分项理清所问">謀望 · 家宅 · 婚姻 · 失物 · 官事 · 行人 · 占病</p><button id="category-open" class="quiet-link" type="button" aria-haspopup="dialog">分項參看</button></div>
+        <button id="ritual-start" class="primary-action" type="button">開始祝禱</button>
+      </div>
+    </section>
+    <section id="preparation" aria-label="祝诵正文" aria-hidden="true" inert>
+      <div id="ritual-text" class="ritual-scroll" tabindex="0" aria-label="宝诰、御赞、祈签祝文与举签念文"></div>
+      <div class="preparation-actions">
+        <p class="ritual-help">某鄉貫、某人、某事，念誦時自行祝告。</p>
+        <div class="ritual-controls"><button id="focus-return" class="text-action" type="button">回看寶像</button><button id="begin" class="primary-action" type="button">展牌選取</button></div>
+      </div>
+    </section>
+    <div id="cards" role="group" aria-label="环绕观看者的卡牌"></div>
+    <div id="edge-left" class="edge-guide" aria-hidden="true"><span>向左浏览</span></div>
+    <div id="edge-right" class="edge-guide" aria-hidden="true"><span>向右浏览</span></div>
+    <div id="read-card-anchor" aria-hidden="true"></div>
+    <section id="reading" aria-labelledby="reading-title" hidden inert>
+      <header class="reading-heading"><p id="reading-number" class="eyebrow"></p><h2 id="reading-title" tabindex="-1"></h2></header>
+      <div id="reading-scroll" tabindex="0" aria-label="簽文與分項"><div id="reading-content"></div></div>
+      <div class="reading-actions"><button id="reading-guide-open" class="quiet-link" type="button" aria-haspopup="dialog">分項參看</button><button id="finish" class="primary-action" type="button">結束本次</button></div>
+    </section>
+    <section id="ending" aria-labelledby="ending-title" hidden>
+      <p class="eyebrow">本次已畢</p><h2 id="ending-title" tabindex="-1"></h2>
+      <p id="ending-number"></p>
+      <div class="ending-actions"><button id="review" class="primary-action" type="button">回看本簽</button><button id="restart" class="text-action" type="button">開始新一次</button></div>
+    </section>
+    <div id="sky-controls" hidden><p>環顧星空</p><button id="dipper-toggle" type="button" aria-pressed="false">顯示北斗對照</button><button id="sky-reset" type="button">恢復視角</button></div>
+    <div id="star-tooltip" role="status" hidden></div>
+    <footer class="footer"><div id="hint" tabindex="-1" aria-live="polite"></div><button id="reshuffle" type="button" hidden>重新洗牌</button></footer>
+    <p id="storage-note" role="status" hidden></p>
+    <p id="render-note" hidden role="status">已使用平面牌背，可照常選牌。</p>
+    <p id="accessible-status" class="sr-only" aria-live="polite"></p>
+  </main>
+  <dialog id="category-dialog" aria-labelledby="category-title">
+    <div class="dialog-head"><p class="eyebrow">所問之事</p><button id="category-close" type="button" aria-label="關閉分項參看">關閉</button></div>
+    <h2 id="category-title">分項參看</h2>
+    <p>聖意為總覽，其餘分項依所問參看。</p>
+    <dl id="category-content"></dl>
+  </dialog>
+  <dialog id="source-dialog" aria-labelledby="source-title">
+    <div class="dialog-head"><p class="eyebrow">關於</p><button id="source-close" type="button" aria-label="关闭说明">關閉</button></div>
+    <h2 id="source-title">玄天上帝感應靈籤</h2>
+    <p>祝禱文字與四十九籤，據三家本《道藏》所收《玄天上帝百字聖號》（第36冊337–355頁）整理。</p>
+    <div class="source-links"><a href="https://homeinmists.ilotus.org/docs/S36.pdf" target="_blank" rel="noopener">影印本</a><a href="https://github.com/kanripo/KR5h0052" target="_blank" rel="noopener">電子轉錄</a></div>
+    <details><summary>寶像與牌背</summary><p>寶像參照國立臺灣歷史博物館藏《玄帝畫像掛軸》（2005.004.0007，PDM）；尊稱據鳳山北極殿。牌背為鎮天寶符，配《靈寶無量度人上經大法》卷七十二所刊上清靈寶大法司玉璽（三家本3:1060）。</p><div class="source-links"><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2005.004.0007&amp;a=132" target="_blank" rel="noopener">館藏原圖</a><a href="https://www.peichi.org/index.php?ban=belief&amp;parent_id=12" target="_blank" rel="noopener">尊稱出處</a><a href="https://homeinmists.ilotus.org/docs/S03.pdf" target="_blank" rel="noopener">印圖出處</a></div></details>
+    <details><summary>星空與素材授權</summary><p>星空採用 XHIP 星表的5,044顆恆星，保留J2000參考星位；屬固定星區，不代表此時此地的觀測天空。</p><div class="source-links"><a href="https://github.com/ofrohn/d3-celestial#files" target="_blank" rel="noopener">星表資料</a><a href="https://github.com/Stellarium/stellarium-skycultures/blob/master/chinese/description.md" target="_blank" rel="noopener">北斗對照</a></div><p class="credit">星表轉換資料 © Olaf Frohn，BSD-3-Clause；北斗對照線 CC BY-SA 4.0；Three.js，MIT。授權全文包含於本檔。</p></details>
+    <details id="reading-sources" hidden><summary>字詞參看依據</summary><div id="reading-source-links" class="source-links"></div></details>
+    <img class="deity-source" src="assets/xuantian-source-nmth-2005.004.0007.jpg" alt="国立台湾历史博物馆藏《玄帝画像挂轴》原图。" hidden>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,22 @@
+:root{--ink:#d8dfda;--gold:#ada482}
+.masthead{top:32px;left:38px;right:38px;align-items:center}
+.identity{display:flex;gap:15px;align-items:baseline;opacity:.86}
+.identity p{font-size:15px;letter-spacing:.23em;margin:0}
+.identity h1{font-size:22px;letter-spacing:.2em}
+.hairline{display:none}
+.masthead nav{font:14px "PingFang SC",sans-serif;gap:24px;letter-spacing:.04em;color:#b1bec6}
+#cards{perspective:none;transform-style:flat}
+.oracle-card{left:50%;top:50%;width:78px;height:132px;margin-left:-39px;margin-top:-66px;transform-origin:center;will-change:transform}
+.card-back{background:linear-gradient(125deg,#203645,#182b39 42%,#1c303e 70%,#12232f);border:1px solid #a8a38699;box-shadow:inset 0 0 0 2px #10202b,inset 0 0 0 3px #9e987d35,1px 0 1px #b4b39b60;filter:brightness(var(--surface-light,1))}
+.card-back:before{inset:8px;border:1px solid #a7a18330;background:repeating-linear-gradient(91deg,#acbdc205 0 1px,transparent 1px 3px)}
+.card-back:after{inset:17px 15px;border-color:#afb3a118;border-radius:12%;box-shadow:none}
+.card-front strong{font-size:23px}.card-front small{font-size:8px;letter-spacing:.12em}
+.oracle-card.selected .card-back{box-shadow:inset 0 0 0 2px #10202b,inset 0 0 0 3px #9e987d35,1px 0 1px #b4b39b60}
+.footer{left:38px;right:38px;bottom:28px}.study-mark{font-size:12px;color:#7e909b}.study-mark span{font-size:12px;color:#607783}#hint{font-family:"PingFang SC",sans-serif;font-size:14px;letter-spacing:.12em;color:#acbcc6}
+.vignette{background:radial-gradient(ellipse at 50% 48%,transparent 38%,#030b1445 100%)}
+#reading{top:24%;left:54%;width:36%;max-height:65%}#reading h2{font-size:34px}
+.revealing .identity,.reading .identity,.returning .identity{transform:none;opacity:.35}
+.revealing #sky,.reading #sky{opacity:.65}
+.look-mode{cursor:grab}.look-mode.dragging{cursor:grabbing}.look-mode .oracle-card{pointer-events:none!important}
+.look-mode .identity{opacity:.55}#sky-controls{left:38px;bottom:100px}
+@media(max-width:1100px){.masthead{left:26px;right:26px}.identity h1{font-size:20px}.identity p{font-size:14px}.footer{left:26px;right:26px}#reading{left:53%;width:42%}}

@@ -1,0 +1,37 @@
+/* A stable image to contemplate; the same space opens to recitation and cards. */
+#attunement{position:absolute;inset:0;z-index:1700;pointer-events:none;opacity:1;transition:opacity 1.1s ease}
+#sacred-image{position:absolute;left:50%;top:10%;height:64%;width:auto;aspect-ratio:2/3;margin:0;transform:translateX(-50%);opacity:.92;transition:left 1.35s cubic-bezier(.22,.65,.25,1),top 1.35s ease,height 1.35s ease,opacity 1s ease;isolation:isolate}
+#sacred-image::before{content:"";position:absolute;inset:5% -12% 2%;z-index:-1;background:radial-gradient(ellipse,#07111fd9 12%,#07111f66 53%,transparent 72%);filter:blur(14px)}
+#deity{display:block;width:100%;height:calc(100% - 68px);object-fit:contain;filter:brightness(1.24) saturate(.64);user-select:none;-webkit-user-drag:none}
+#deity-name{width:max-content;max-width:88vw;position:relative;left:50%;transform:translateX(-50%);margin-top:13px;text-align:center;color:#c6b68b;line-height:1.8;font-size:19px;letter-spacing:.15em}
+#deity-name span{display:block;white-space:nowrap}
+#deity-name span+span{margin-top:2px;color:#a89b7c;font-size:13px;letter-spacing:.08em}
+#focus-guide{position:absolute;top:77%;left:50%;width:min(640px,88vw);transform:translateX(-50%);text-align:center;pointer-events:auto;transition:opacity .55s ease}
+#focus-guide p{margin:0;font-size:18px;line-height:1.9;letter-spacing:.14em;color:#cec7b3}
+#focus-guide p+p{font-size:16px;letter-spacing:.09em;color:#99a8b0;margin-top:4px}
+#focus-guide .primary-action{margin-top:12px;padding:9px 16px;font-size:17px}
+#focus-guide .question-categories{font-size:13px;letter-spacing:.06em;line-height:1.7;color:#8c9b9f;margin-top:10px}
+.preparing .footer{opacity:0;pointer-events:none}
+#experience[data-preparation="contemplating"] #preparation{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px)}
+#experience[data-preparation="ritual"] #sacred-image{left:77%;top:20%;height:55%;opacity:.73}
+#experience[data-preparation="ritual"] #focus-guide{opacity:0;visibility:hidden;pointer-events:none}
+#preparation{left:9%;right:auto;top:17%;bottom:14%;width:min(640px,44vw);margin:0;opacity:1;visibility:visible;transform:none;transition:opacity .8s ease,transform 1s ease}
+#preparation .ritual-scroll{flex:1;padding:8px 26px 28px 0;line-height:2.05;font-size:19px;mask-image:linear-gradient(transparent,#000 8px,#000 calc(100% - 20px),transparent)}
+#preparation .ritual-section h3{font-size:18px;letter-spacing:.18em;margin-bottom:16px}
+#preparation .ritual-section+.ritual-section{margin-top:32px;padding-top:27px}
+#preparation .preparation-actions{display:block;padding-top:14px;border-color:#b3a58038}
+.ritual-help{font:14px/1.8 "PingFang SC",sans-serif;color:#93a4af;margin:0 0 9px}
+.ritual-controls{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.ritual-controls .text-action{font-size:14px;color:#a6b2b7;margin:0;padding:8px 0;border-color:transparent;letter-spacing:.12em}
+.ritual-controls .primary-action{font-size:17px;padding:8px 4px}
+.reviewing-prayer #preparation{background:none;box-shadow:none}
+.reviewing-prayer #attunement{background:radial-gradient(ellipse at 50% 50%,#07111fc9,transparent 78%)}
+.entering #attunement{opacity:0}
+.entering #preparation{opacity:0;transform:translateY(-16px);pointer-events:none}
+.deity-source{display:block;width:min(260px,100%);height:auto;margin:20px auto}
+.deity-source[hidden]{display:none}
+#attunement[hidden]{display:none}
+@media(max-height:760px){#sacred-image{top:10%;height:58%}#focus-guide{top:71%}#focus-guide p{font-size:17px}#focus-guide p+p{font-size:15px}#focus-guide .primary-action{margin-top:12px}#preparation{top:15%;bottom:12%}#preparation .ritual-scroll{font-size:18px}#preparation .ritual-section h3{font-size:17px}.ritual-help{font-size:13px}#experience[data-preparation="ritual"] #sacred-image{top:19%;height:56%}}
+@media(max-width:1000px){#preparation{left:7%;width:47vw}#experience[data-preparation="ritual"] #sacred-image{left:79%;height:50%;top:24%}}
+@media(max-width:700px){#sacred-image{top:12%;height:53%;max-width:90vw}#focus-guide{top:69%;width:90vw}#focus-guide p{font-size:17px}#focus-guide p+p{font-size:14px;letter-spacing:.04em}#focus-guide .primary-action{margin-top:18px}#deity-name{font-size:17px}#deity-name span+span{font-size:12px;letter-spacing:.02em}#experience[data-preparation="ritual"] #sacred-image{left:50%;top:9%;height:19%;opacity:.5}#experience[data-preparation="ritual"] #deity{height:calc(100% - 49px)}#experience[data-preparation="ritual"] #deity-name{font-size:14px;margin-top:3px;line-height:1.5}#experience[data-preparation="ritual"] #deity-name span+span{font-size:11px}#preparation{left:7%;right:7%;top:28%;bottom:11%;width:auto}#preparation .ritual-scroll{font-size:17px;padding-right:12px}.ritual-help{font-size:12px}.ritual-controls .primary-action{font-size:16px}.ritual-controls .text-action{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#attunement,#sacred-image,#focus-guide,#preparation{transition:none}}

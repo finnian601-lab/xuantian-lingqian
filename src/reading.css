@@ -1,0 +1,58 @@
+/* The selected card stays in the same space; only the reading body scrolls. */
+#reading{left:52%;top:15%;width:min(39%,610px);height:76%;max-height:740px;display:flex;flex-direction:column;overflow:visible;padding:0;opacity:0;transform:translateY(12px);transition:opacity .65s ease,transform .8s cubic-bezier(.22,.65,.25,1);pointer-events:none}
+.reading #reading,.reading-arriving #reading{opacity:1;transform:translateY(0)}
+.reading #reading{pointer-events:auto}
+.reading-heading{flex:none;padding:0 24px 23px 0;border-bottom:1px solid #b3a58036}
+#reading #reading-number{font-size:14px;letter-spacing:.2em;color:#aa9e82;line-height:1.7;margin:0 0 10px}
+#reading h2{font-size:36px;letter-spacing:.16em;line-height:1.45;margin:0;color:#e1d3ae}
+#reading-title:focus,#ending-title:focus{outline:none}
+#reading-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#7f87754d transparent;scroll-padding:20px;mask-image:linear-gradient(transparent,#000 10px,#000 calc(100% - 12px),transparent)}
+#reading-scroll:focus-visible{outline:1px solid #b3a58055;outline-offset:6px}
+#reading-content{padding:18px 24px 22px 0}
+#reading .reading-label{font-size:13px;letter-spacing:.24em;color:#ad9e79;margin:0 0 12px;line-height:1.7}
+#reading .poem{font-size:24px;line-height:1.65;letter-spacing:.12em;color:#e1dccb;margin:0 0 18px}
+.reading-divider{height:1px;width:42px;background:#b3a5805e;margin:0 0 16px}
+#reading .reading-guide{font-size:14px;letter-spacing:.04em;line-height:1.8;color:#a2adae;margin:0 0 12px}
+.reading-topics{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 0 12px}
+.reading-topics button{font-size:16px;letter-spacing:.1em;line-height:1.6;color:#abb5b4;padding:5px 0 6px;border-bottom:1px solid transparent}
+.reading-topics button:hover,.reading-topics button[aria-pressed="true"]{color:#e2d3ae;border-bottom-color:#b6a176}
+#reading-topic{padding:0 0 16px}
+#reading-topic h3{font-size:14px;font-weight:400;letter-spacing:.2em;color:#bbaa83;margin:0 0 9px;line-height:1.6}
+#reading-topic .category-poem{font-size:21px;line-height:1.7;letter-spacing:.1em;margin:0;color:#d4d7ce}
+#reading details{border-top:1px solid #b3a58030;padding:15px 0}
+#reading summary{font-size:16px;letter-spacing:.12em;color:#aeb8b4}
+#reading .original-explanation>p{font-size:17px;line-height:2.1;letter-spacing:.035em;color:#b9c2bc;margin:18px 0 5px;text-wrap:pretty}
+.word-notes dl{margin:20px 0 0}
+.word-notes dl>div+div{margin-top:20px}
+.word-notes dt{font-size:16px;letter-spacing:.08em;color:#cebf9e;line-height:1.7;margin-bottom:5px}
+.word-notes dd{font-size:16px;line-height:1.9;color:#b3bfbd;margin:0}
+.reading-actions{flex:none;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0 0;border-top:1px solid #b3a58036}
+#reading #finish{font-size:17px;margin:0;padding:8px 3px}
+.quiet-link{font-size:14px;line-height:1.7;letter-spacing:.06em;color:#9aa9ad;padding:5px 0;border-bottom:1px solid #9aa9ad42}
+.quiet-link:hover{color:#ded0ac;border-color:#b6a176}
+.question-reference{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:4px 18px;margin-top:9px}
+#focus-guide .question-categories{font-size:14px;margin:0}
+.question-reference .quiet-link{font-size:13px;padding:0;white-space:nowrap}
+#category-dialog{width:min(650px,90vw)}
+#category-close{font-size:14px;color:#b8c5cb;padding-top:4px}
+#category-content{margin:25px 0 0}
+#category-content>div{display:grid;grid-template-columns:4em 1fr;gap:22px;padding:16px 0;border-top:1px solid #b3a58030}
+#category-content dt{font-size:17px;letter-spacing:.14em;line-height:1.9;color:#d1c19d}
+#category-content dd{font-family:"Songti SC","Noto Serif CJK SC",serif;font-size:17px;line-height:1.9;color:#bbc7c5;margin:0}
+#ending{left:52%;top:35%;width:min(39%,610px);padding:28px 0;border-top:1px solid #b3a58036;animation:ending-arrive .7s ease both}
+#ending .eyebrow{font-size:14px;letter-spacing:.2em;color:#a79c82;margin:0 0 16px}
+#ending h2{font-size:36px;letter-spacing:.16em;color:#e1d3ae;margin:0 0 16px;line-height:1.45}
+#ending-number{font-size:16px;letter-spacing:.16em;color:#aab4b1;line-height:1.8;margin:0}
+.ending-actions{margin-top:35px;gap:34px;align-items:baseline}
+.ending-actions .text-action{font-size:15px;letter-spacing:.08em;padding:9px 0}
+@keyframes ending-arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card-front{background:linear-gradient(115deg,#ded6c3,#c5bca7);border-color:#8a7857;color:#26373c;box-shadow:inset 0 0 0 3px #d7cfbc,inset 0 0 0 3.3px #8a78576b}
+.card-front .front-heading{font-size:4.6px;letter-spacing:.07em;margin:0}
+.card-front .front-title{font-size:6.8px;letter-spacing:.1em;margin:6px 0 12px}
+.front-poem{gap:6.6px}
+.front-poem span{font-size:5.4px;letter-spacing:.42em;line-height:1.2}
+.card-front small{font-size:3px;letter-spacing:.12em;margin-top:12px}
+@media(max-height:760px){#reading{top:14%;height:77%}.reading-heading{padding-bottom:15px}#reading h2{font-size:30px}#reading #reading-number{margin-bottom:7px}#reading-content{padding-top:15px}#reading .poem{font-size:22px;line-height:1.75;margin-bottom:19px}#reading-topic .category-poem{font-size:20px;line-height:1.75}.reading-actions{padding-top:10px}#ending h2{font-size:30px}}
+@media(max-width:1100px){#reading,#ending{left:51%;width:43%}.reading-topics{gap:6px 15px}.reading-heading{padding-right:16px}#reading-content{padding-right:16px}}
+@media(max-width:650px){#reading{top:43%;left:8%;width:84%;height:49%;max-height:none}#reading h2{font-size:25px}.reading-heading{padding-bottom:10px}#reading #reading-number{font-size:13px;margin-bottom:5px}#reading-content{padding-top:12px}#reading .poem{font-size:20px;line-height:1.7}#reading-topic .category-poem{font-size:19px}#reading #finish{font-size:16px}.reading-actions{padding-top:8px}.reading-topics button{font-size:15px}.question-reference{gap:3px 12px}#focus-guide .question-categories{font-size:12px}.question-reference .quiet-link{font-size:12px}#ending{left:10%;top:46%;width:80%}#ending h2{font-size:28px}#category-content>div{grid-template-columns:3em 1fr;gap:15px}#category-content dd{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#reading,#ending{transition:none;animation:none}}
