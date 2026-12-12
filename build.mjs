@@ -3,7 +3,7 @@ import { build } from 'esbuild';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, extname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
@@ -50,6 +50,7 @@ const generated = new Map([
   ['material.bundle.js',bundle.outputFiles[0].text],
 ]);
 const scripts = [];
+const imageTypes = { '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml' };
 let html = read('index.source.html')
   .replace(/<link rel="stylesheet" href="([^"]+)">/g, (_,name) => '<style>\n'+read(name)+'\n</style>')
   .replace(/<script src="([^"]+)" defer><\/script>/g, (_,name) => {
@@ -58,10 +59,12 @@ let html = read('index.source.html')
     return '';
   })
   .replace(/<img([^>]*?)src="(assets\/[^"]+)"/g, (_,before,name) => {
-    const mime = name.endsWith('.png') ? 'image/png' : 'image/jpeg';
+    const mime = imageTypes[extname(name).toLowerCase()];
+    assert(mime, 'Unsupported image type: '+name);
     return '<img'+before+'src="data:'+mime+';base64,'+readFileSync(join(src,name)).toString('base64')+'"';
   });
 assert.equal(scripts.length,7);
+assert.match(html, /<img id="deity"[^>]* src="data:image\/svg\+xml;base64,/);
 const credits = [
   'XHIP data converted by d3-celestial\n'+read('data/LICENSE-d3-celestial.txt'),
   'Beidou reference line from Stellarium Chinese sky culture. CC BY-SA 4.0.\nhttps://creativecommons.org/licenses/by-sa/4.0/\nhttps://github.com/Stellarium/stellarium-skycultures/blob/master/chinese/description.md\nOnly the Beidou HIP sequence was extracted.',
