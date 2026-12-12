@@ -1,0 +1,1621 @@
+{
+  "version": "reading-support-2026-12-12-v2",
+  "categories": [
+    {
+      "label": "謀望",
+      "text": "所謀求之事與希望達成的志願。"
+    },
+    {
+      "label": "家宅",
+      "text": "居處、家中人口與家業的情況。"
+    },
+    {
+      "label": "婚姻",
+      "text": "婚配、結親與夫妻之事。"
+    },
+    {
+      "label": "失物",
+      "text": "遺失物品的下落與尋找。"
+    },
+    {
+      "label": "官事",
+      "text": "涉及官府的事，文中多指訴訟爭端。"
+    },
+    {
+      "label": "行人",
+      "text": "在外之人的消息、處境與歸期。"
+    },
+    {
+      "label": "占病",
+      "text": "就疾病及病中情況所作的占問。"
+    }
+  ],
+  "entries": [
+    {
+      "id": "yanliu",
+      "term": "淹留",
+      "text": "停留、延宕，事情未能及時向前。",
+      "occurrences": [
+        {
+          "lotId": 5,
+          "field": "行人",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 20,
+          "field": "官事",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 22,
+          "field": "占病",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 23,
+          "field": "占病",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 28,
+          "field": "占病",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 29,
+          "field": "家宅",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 32,
+          "field": "占病",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 36,
+          "field": "家宅",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 37,
+          "field": "行人",
+          "matchedText": "淹留"
+        },
+        {
+          "lotId": 38,
+          "field": "家宅",
+          "matchedText": "淹留"
+        }
+      ]
+    },
+    {
+      "id": "jiban",
+      "term": "羈絆",
+      "text": "受到牽制，難以脫身或離開。",
+      "occurrences": [
+        {
+          "lotId": 20,
+          "field": "行人",
+          "matchedText": "羈絆"
+        },
+        {
+          "lotId": 42,
+          "field": "行人",
+          "matchedText": "羈絆"
+        }
+      ]
+    },
+    {
+      "id": "yuchen-yanyao",
+      "term": "魚沉鴈杳／鴈杳魚沉",
+      "text": "形容音信斷絕，久無消息。",
+      "occurrences": [
+        {
+          "lotId": 2,
+          "field": "行人",
+          "matchedText": "鴈杳魚沉"
+        },
+        {
+          "lotId": 12,
+          "field": "行人",
+          "matchedText": "魚沉鴈杳"
+        }
+      ]
+    },
+    {
+      "id": "pitai",
+      "term": "否、泰",
+      "text": "本為《易》的兩個卦名，後用來指處境的閉塞與通達；否極泰來即由困厄轉向順遂。",
+      "occurrences": [
+        {
+          "lotId": 3,
+          "field": "聖意",
+          "matchedText": "否極從今喜泰來"
+        },
+        {
+          "lotId": 47,
+          "field": "謀望",
+          "matchedText": "否泰相兼"
+        }
+      ]
+    },
+    {
+      "id": "changuang",
+      "term": "蟾光",
+      "text": "月光；古人以蟾代稱月亮。",
+      "occurrences": [
+        {
+          "lotId": 15,
+          "field": "官事",
+          "matchedText": "蟾光"
+        },
+        {
+          "lotId": 30,
+          "field": "行人",
+          "matchedText": "蟾光"
+        },
+        {
+          "lotId": 46,
+          "field": "行人",
+          "matchedText": "蟾光"
+        }
+      ]
+    },
+    {
+      "id": "changong-zhegui",
+      "term": "蟾宮折桂",
+      "text": "蟾宮指月亮，折桂是科舉及第的比喻。",
+      "occurrences": [
+        {
+          "lotId": 23,
+          "field": "謀望",
+          "matchedText": "蟾宫折桂"
+        }
+      ]
+    },
+    {
+      "id": "kunpeng",
+      "term": "鯤化為鵬",
+      "text": "出自《莊子·逍遙遊》：北冥的大魚鯤化為鵬鳥，展翼遠飛。",
+      "occurrences": [
+        {
+          "lotId": 21,
+          "field": "聖意",
+          "matchedText": "鯤化為鵬"
+        }
+      ]
+    },
+    {
+      "id": "sai-vow",
+      "term": "賽",
+      "text": "此處指酬神還願，履行先前所許之願。",
+      "occurrences": [
+        {
+          "lotId": 2,
+          "field": "占病",
+          "matchedText": "有願在心宜早賽"
+        },
+        {
+          "lotId": 19,
+          "field": "占病",
+          "matchedText": "好把心頭願早賽"
+        },
+        {
+          "lotId": 27,
+          "field": "占病",
+          "matchedText": "不如早賽心頭願"
+        },
+        {
+          "lotId": 30,
+          "field": "占病",
+          "matchedText": "須知舊願宜先賽"
+        },
+        {
+          "lotId": 47,
+          "field": "占病",
+          "matchedText": "有願在心宜早賽"
+        }
+      ]
+    },
+    {
+      "id": "liujia",
+      "term": "六甲",
+      "text": "此處指懷孕及生產之事。",
+      "occurrences": [
+        {
+          "lotId": 1,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 2,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 3,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 4,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 5,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 6,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 7,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 8,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 9,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 10,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 11,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 12,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 13,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 14,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 15,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 16,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 17,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 18,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 19,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 20,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 21,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 22,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 23,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 24,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 25,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 26,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 27,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 28,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 29,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 30,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 31,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 32,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 33,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 34,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 35,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 36,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 37,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 38,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 39,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 40,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 41,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 42,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 43,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 44,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 45,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 46,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 47,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 48,
+          "field": "解曰",
+          "matchedText": "六甲"
+        },
+        {
+          "lotId": 49,
+          "field": "解曰",
+          "matchedText": "六甲"
+        }
+      ]
+    },
+    {
+      "id": "tiancan",
+      "term": "田蠶",
+      "text": "農田耕作與養蠶之事，文中多指其收成。",
+      "occurrences": [
+        {
+          "lotId": 1,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 2,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 3,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 4,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 5,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 6,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 7,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 8,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 10,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 10,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 11,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 11,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 12,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 12,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 13,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 14,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 15,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 15,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 17,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 18,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 18,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 19,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 20,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 21,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 21,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 22,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 23,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 24,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 25,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 26,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 26,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 27,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 28,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 29,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 29,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 30,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 31,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 32,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 33,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 34,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 35,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 35,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 36,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 37,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 38,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 39,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 40,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 41,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 42,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 43,
+          "field": "家宅",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 43,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 44,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 45,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 46,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 47,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 48,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        },
+        {
+          "lotId": 49,
+          "field": "解曰",
+          "matchedText": "田蠶"
+        }
+      ]
+    },
+    {
+      "id": "liuchu",
+      "term": "六畜",
+      "text": "馬、牛、羊、雞、犬、豬等家養牲畜。",
+      "occurrences": [
+        {
+          "lotId": 1,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 2,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 3,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 4,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 5,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 6,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 7,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 8,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 9,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 11,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 12,
+          "field": "家宅",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 12,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 13,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 14,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 15,
+          "field": "家宅",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 15,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 16,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 18,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 19,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 20,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 21,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 22,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 23,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 24,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 25,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 26,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 27,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 28,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 29,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 30,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 31,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 32,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 33,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 34,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 35,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 36,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 37,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 38,
+          "field": "家宅",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 38,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 39,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 40,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 41,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 42,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 43,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 44,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 46,
+          "field": "家宅",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 46,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 48,
+          "field": "解曰",
+          "matchedText": "六畜"
+        },
+        {
+          "lotId": 49,
+          "field": "解曰",
+          "matchedText": "六畜"
+        }
+      ]
+    },
+    {
+      "id": "xiaokou",
+      "term": "小口",
+      "text": "家中的年幼人口。",
+      "occurrences": [
+        {
+          "lotId": 2,
+          "field": "家宅",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 2,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 7,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 9,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 12,
+          "field": "家宅",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 12,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 17,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 23,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 32,
+          "field": "聖意",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 39,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 41,
+          "field": "聖意",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 44,
+          "field": "解曰",
+          "matchedText": "小口"
+        },
+        {
+          "lotId": 49,
+          "field": "解曰",
+          "matchedText": "小口"
+        }
+      ]
+    },
+    {
+      "id": "shengteng",
+      "term": "昇騰／升騰",
+      "text": "騰空而起。也可借喻仕途或事業的升進。",
+      "occurrences": [
+        {
+          "lotId": 1,
+          "field": "聖意",
+          "matchedText": "此日昇騰果遂期"
+        },
+        {
+          "lotId": 14,
+          "field": "聖意",
+          "matchedText": "一日昇騰歸北海"
+        },
+        {
+          "lotId": 34,
+          "field": "聖意",
+          "matchedText": "變化昇騰須有日"
+        },
+        {
+          "lotId": 40,
+          "field": "聖意",
+          "matchedText": "此日升騰還自在"
+        },
+        {
+          "lotId": 45,
+          "field": "謀望",
+          "matchedText": "蟄奮升騰枯木榮"
+        }
+      ]
+    },
+    {
+      "id": "dongjun",
+      "term": "東君",
+      "text": "此處指春神。前句寫花開遇風，這裡說還要借春神之力。",
+      "occurrences": [
+        {
+          "lotId": 4,
+          "field": "聖意",
+          "matchedText": "須藉東君輕借力"
+        }
+      ]
+    },
+    {
+      "id": "shoujiu",
+      "term": "守舊",
+      "text": "沿用原來的做法，暫不更動。",
+      "occurrences": [
+        {
+          "lotId": 6,
+          "field": "聖意",
+          "matchedText": "守舊却宜休改革"
+        },
+        {
+          "lotId": 16,
+          "field": "解曰",
+          "matchedText": "守舊"
+        },
+        {
+          "lotId": 17,
+          "field": "解曰",
+          "matchedText": "守舊"
+        },
+        {
+          "lotId": 24,
+          "field": "解曰",
+          "matchedText": "守舊"
+        },
+        {
+          "lotId": 25,
+          "field": "聖意",
+          "matchedText": "且宜守舊方為吉"
+        },
+        {
+          "lotId": 25,
+          "field": "謀望",
+          "matchedText": "不如守舊依稀過"
+        },
+        {
+          "lotId": 25,
+          "field": "解曰",
+          "matchedText": "守舊"
+        },
+        {
+          "lotId": 30,
+          "field": "解曰",
+          "matchedText": "守舊"
+        },
+        {
+          "lotId": 31,
+          "field": "謀望",
+          "matchedText": "勸君守舊待時光"
+        },
+        {
+          "lotId": 34,
+          "field": "聖意",
+          "matchedText": "但宜守舊待明時"
+        },
+        {
+          "lotId": 37,
+          "field": "聖意",
+          "matchedText": "出入不宜須守舊"
+        },
+        {
+          "lotId": 37,
+          "field": "解曰",
+          "matchedText": "守舊"
+        },
+        {
+          "lotId": 39,
+          "field": "謀望",
+          "matchedText": "不如守舊隨緣過"
+        },
+        {
+          "lotId": 44,
+          "field": "聖意",
+          "matchedText": "只宜守舊方為吉"
+        },
+        {
+          "lotId": 46,
+          "field": "謀望",
+          "matchedText": "寬心守舊待時來"
+        }
+      ]
+    },
+    {
+      "id": "panhuan",
+      "term": "盤桓",
+      "text": "在一處逗留。這裡寫漁舟暫泊灘前，停而未進。",
+      "occurrences": [
+        {
+          "lotId": 8,
+          "field": "聖意",
+          "matchedText": "漁舟泊此且盤桓"
+        }
+      ]
+    },
+    {
+      "id": "zhengsong",
+      "term": "爭訟",
+      "text": "因爭執而打官司。「爭訟了」指訴訟已經了結。",
+      "occurrences": [
+        {
+          "lotId": 11,
+          "field": "聖意",
+          "matchedText": "囚人出獄爭訟了"
+        },
+        {
+          "lotId": 19,
+          "field": "聖意",
+          "matchedText": "爭訟見官多有理"
+        }
+      ]
+    },
+    {
+      "id": "ji-oar",
+      "term": "楫",
+      "text": "划船的槳。「無楫」「失楫」都寫船失去操持，容易隨水漂流。",
+      "occurrences": [
+        {
+          "lotId": 20,
+          "field": "聖意",
+          "matchedText": "有舟無楫難撑載"
+        },
+        {
+          "lotId": 20,
+          "field": "占病",
+          "matchedText": "失楫逢危在險中"
+        }
+      ]
+    },
+    {
+      "id": "xianda",
+      "term": "顯達",
+      "text": "顯貴、通達。說到仕途，指地位和聲望有所提升。",
+      "occurrences": [
+        {
+          "lotId": 24,
+          "field": "聖意",
+          "matchedText": "所謀顯達家門吉"
+        },
+        {
+          "lotId": 26,
+          "field": "聖意",
+          "matchedText": "禄位高遷尤顯達"
+        },
+        {
+          "lotId": 38,
+          "field": "聖意",
+          "matchedText": "君子進身須顯達"
+        },
+        {
+          "lotId": 45,
+          "field": "解曰",
+          "matchedText": "顯達"
+        }
+      ]
+    },
+    {
+      "id": "she-distance",
+      "term": "賒",
+      "text": "形容路途遙遠。「路轉賒」意為路途越發遙遠。",
+      "occurrences": [
+        {
+          "lotId": 12,
+          "field": "占病",
+          "matchedText": "夢入幽冥路已賒"
+        },
+        {
+          "lotId": 25,
+          "field": "聖意",
+          "matchedText": "欲望青雲路轉賒"
+        },
+        {
+          "lotId": 46,
+          "field": "行人",
+          "matchedText": "坐想行思去路賒"
+        }
+      ]
+    },
+    {
+      "id": "rang",
+      "term": "禳",
+      "text": "祭告神明，祈求消災解厄。",
+      "occurrences": [
+        {
+          "lotId": 10,
+          "field": "家宅",
+          "matchedText": "冬深人口宜禳保"
+        },
+        {
+          "lotId": 27,
+          "field": "聖意",
+          "matchedText": "且宜作福求禳度"
+        },
+        {
+          "lotId": 29,
+          "field": "解曰",
+          "matchedText": "保禳"
+        },
+        {
+          "lotId": 31,
+          "field": "解曰",
+          "matchedText": "保禳"
+        },
+        {
+          "lotId": 32,
+          "field": "聖意",
+          "matchedText": "病者修禳能減半"
+        },
+        {
+          "lotId": 32,
+          "field": "占病",
+          "matchedText": "早修禳灾可及脫"
+        },
+        {
+          "lotId": 32,
+          "field": "解曰",
+          "matchedText": "保禳"
+        },
+        {
+          "lotId": 33,
+          "field": "解曰",
+          "matchedText": "保禳"
+        },
+        {
+          "lotId": 38,
+          "field": "占病",
+          "matchedText": "不肯修禳難保安"
+        },
+        {
+          "lotId": 48,
+          "field": "占病",
+          "matchedText": "如今急早求禳保"
+        },
+        {
+          "lotId": 48,
+          "field": "解曰",
+          "matchedText": "保禳"
+        }
+      ]
+    },
+    {
+      "id": "koushe",
+      "term": "口舌",
+      "text": "指言辭。說「有口舌」或「防口舌」，多指因言語而起的是非與爭執。",
+      "occurrences": [
+        {
+          "lotId": 6,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 8,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 10,
+          "field": "解曰",
+          "matchedText": "防口舌"
+        },
+        {
+          "lotId": 10,
+          "field": "解曰",
+          "matchedText": "有口舌"
+        },
+        {
+          "lotId": 14,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 20,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 23,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 27,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 28,
+          "field": "聖意",
+          "matchedText": "口舌官災遠户庭"
+        },
+        {
+          "lotId": 30,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 32,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 33,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 39,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 46,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 47,
+          "field": "解曰",
+          "matchedText": "口舌"
+        },
+        {
+          "lotId": 49,
+          "field": "聖意",
+          "matchedText": "防愼隂人口舌欺"
+        },
+        {
+          "lotId": 49,
+          "field": "家宅",
+          "matchedText": "口舌無端驀地來"
+        },
+        {
+          "lotId": 49,
+          "field": "解曰",
+          "matchedText": "口舌"
+        }
+      ]
+    },
+    {
+      "id": "qinse",
+      "term": "琴瑟",
+      "text": "琴與瑟合奏，聲音相和。古人常借此比喻夫妻和睦。",
+      "occurrences": [
+        {
+          "lotId": 3,
+          "field": "婚姻",
+          "matchedText": "此際好聽琴瑟韻"
+        },
+        {
+          "lotId": 28,
+          "field": "婚姻",
+          "matchedText": "此際好聽琴瑟韻"
+        },
+        {
+          "lotId": 29,
+          "field": "聖意",
+          "matchedText": "琴瑟調和門户吉"
+        }
+      ]
+    },
+    {
+      "id": "fusang",
+      "term": "扶桑",
+      "text": "古代傳說中東方的神木，相傳太陽從那裡升起。",
+      "occurrences": [
+        {
+          "lotId": 43,
+          "field": "聖意",
+          "matchedText": "日出扶桑萬里明"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "漢典「官事」",
+      "url": "https://www.zdic.net/hant/%E5%AE%98%E4%BA%8B"
+    },
+    {
+      "title": "漢典「行人」",
+      "url": "https://zdic.net/hans/%E8%A1%8C%E4%BA%BA"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》淹留",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=154781&q=1&word=%E7%95%99"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》羈絆",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=87834&q=1&word=%E7%B5%86"
+    },
+    {
+      "title": "教育部《成語典》魚沉雁杳",
+      "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=10971&la=0&webMd=1"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》否泰",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=24924&q=1&word=%E5%90%A6"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》否極泰來",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=22690&ver=4"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》蟾光",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=122968&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》蟾宮折桂",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=122971&q=1&word=%E8%9F%BE"
+    },
+    {
+      "title": "《莊子·逍遙遊》原文（中國哲學書電子化計劃）",
+      "url": "https://ctext.org/zhuangzi/enjoyment-in-untroubled-ease/zh"
+    },
+    {
+      "title": "香港教育局：何志華《重讀經典（一）：〈逍遙遊〉（節錄）及其他》，第20頁",
+      "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/lang/20231130_PDF.pdf#page=20"
+    },
+    {
+      "title": "教育部《異體字字典》賽",
+      "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=43358"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》六甲",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=63806&la=0&powerMode=0"
+    },
+    {
+      "title": "漢典「田蠶」",
+      "url": "https://zdic.net/hans/%E7%94%B0%E8%9A%95"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》六畜",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=63842&q=1&word=%E7%95%9C"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》小口",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=106788"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》升騰",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=132243&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》東君",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=48839&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》守舊",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=130210&q=1&word=%E8%88%8A"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》盤桓",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=23745&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》爭訟",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=117338&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》楫",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5397&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》顯達",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=108237"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》賒",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=8841&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》禳",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=9273&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》口舌",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=77195"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》琴瑟",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=101468&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》琴瑟調和",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=101470&la=0&powerMode=0"
+    },
+    {
+      "title": "教育部《重編國語辭典修訂本》扶桑",
+      "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=37934&la=0&powerMode=0"
+    }
+  ]
+}
