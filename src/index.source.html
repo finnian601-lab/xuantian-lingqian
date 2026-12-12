@@ -29,13 +29,13 @@
       <div class="identity"><p>玄天上帝</p><h1>感應靈籤</h1><span class="hairline" aria-hidden="true"></span></div>
       <nav aria-label="画面选项">
         <button id="preparation-open" type="button" hidden><span class="desktop-label">回看祈籤文</span><span class="mobile-label">祝禱文</span></button>
-        <button id="sky-mode" type="button" aria-pressed="false" hidden>環顧四周</button>
+        <button id="sky-mode" type="button" aria-pressed="false" hidden>觀星</button>
         <button id="source-open" type="button">關於</button>
       </nav>
     </header>
     <section id="attunement" aria-label="存思宝像">
       <figure id="sacred-image">
-        <img id="deity" src="assets/xuantian-selected-gold-local-edit.png" alt="玄天上帝金线坐像。" draggable="false">
+        <img id="deity" src="assets/xuantian-seated-gold.svg" alt="玄天上帝金线坐像。" draggable="false">
         <figcaption id="deity-name"><span>北極鎮天真武玄天上帝</span><span>玉虛師相金闕化身蕩魔永鎮終劫濟苦天尊</span></figcaption>
       </figure>
       <div id="focus-guide">
@@ -56,6 +56,14 @@
     <div id="edge-left" class="edge-guide" aria-hidden="true"><span>向左浏览</span></div>
     <div id="edge-right" class="edge-guide" aria-hidden="true"><span>向右浏览</span></div>
     <div id="read-card-anchor" aria-hidden="true"></div>
+    <button type="button" id="inspect-card" aria-label="放大查看本籤" title="放大查看本籤" hidden>
+      <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8V3h5m4 14h5v-5M8 17H3v-5m14-4V3h-5"/></svg>
+    </button>
+    <section id="lot-view" aria-label="本籤正面" inert>
+      <div id="lot-frame" aria-hidden="true"></div>
+      <p id="lot-text" class="sr-only"></p>
+      <button id="lot-continue" class="primary-action" aria-describedby="lot-text" type="button">讀籤</button>
+    </section>
     <section id="reading" aria-labelledby="reading-title" hidden inert>
       <header class="reading-heading"><p id="reading-number" class="eyebrow"></p><h2 id="reading-title" tabindex="-1"></h2></header>
       <div id="reading-scroll" tabindex="0" aria-label="簽文與分項"><div id="reading-content"></div></div>
@@ -66,8 +74,9 @@
       <p id="ending-number"></p>
       <div class="ending-actions"><button id="review" class="primary-action" type="button">回看本簽</button><button id="restart" class="text-action" type="button">開始新一次</button></div>
     </section>
-    <div id="sky-controls" hidden><p>環顧星空</p><button id="dipper-toggle" type="button" aria-pressed="false">顯示北斗對照</button><button id="sky-reset" type="button">恢復視角</button></div>
-    <div id="star-tooltip" role="status" hidden></div>
+    <div id="sky-controls" hidden>
+      <button id="dipper-toggle" type="button" aria-label="北斗連線" aria-pressed="true">北斗</button>
+    </div>
     <footer class="footer"><div id="hint" tabindex="-1" aria-live="polite"></div><button id="reshuffle" type="button" hidden>重新洗牌</button></footer>
     <p id="storage-note" role="status" hidden></p>
     <p id="render-note" hidden role="status">已使用平面牌背，可照常選牌。</p>
@@ -84,7 +93,7 @@
     <h2 id="source-title">玄天上帝感應靈籤</h2>
     <p>祝禱文字與四十九籤，據三家本《道藏》所收《玄天上帝百字聖號》（第36冊337–355頁）整理。</p>
     <div class="source-links"><a href="https://homeinmists.ilotus.org/docs/S36.pdf" target="_blank" rel="noopener">影印本</a><a href="https://github.com/kanripo/KR5h0052" target="_blank" rel="noopener">電子轉錄</a></div>
-    <details><summary>寶像與牌背</summary><p>寶像參照國立臺灣歷史博物館藏《玄帝畫像掛軸》（2005.004.0007，PDM）；尊稱據鳳山北極殿。牌背為鎮天寶符，配《靈寶無量度人上經大法》卷七十二所刊上清靈寶大法司玉璽（三家本3:1060）。</p><div class="source-links"><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2005.004.0007&amp;a=132" target="_blank" rel="noopener">館藏原圖</a><a href="https://www.peichi.org/index.php?ban=belief&amp;parent_id=12" target="_blank" rel="noopener">尊稱出處</a><a href="https://homeinmists.ilotus.org/docs/S03.pdf" target="_blank" rel="noopener">印圖出處</a></div></details>
+    <details><summary>寶像與牌背</summary><p>寶像參照國立臺灣歷史博物館藏《玄帝畫像掛軸》（2005.004.0007）重新勾繪，衣褶與紋飾有所取捨。參考影像由<a href="https://tcmb.culture.tw/zh-tw/detail?id=11000026240&amp;indexCode=MOCCOLLECTIONS" target="_blank" rel="noopener">文化部典藏網</a>授權，<a href="https://creativecommons.org/licenses/by/3.0/tw/" target="_blank" rel="noopener">CC BY 3.0 TW+</a>。尊稱據鳳山北極殿。牌背為鎮天寶符，配《靈寶無量度人上經大法》卷七十二所刊上清靈寶大法司玉璽（三家本3:1060）。</p><div class="source-links"><a href="https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2005.004.0007&amp;a=132" target="_blank" rel="noopener">館藏原圖</a><a href="https://www.peichi.org/index.php?ban=belief&amp;parent_id=12" target="_blank" rel="noopener">尊稱出處</a><a href="https://homeinmists.ilotus.org/docs/S03.pdf" target="_blank" rel="noopener">印圖出處</a></div></details>
     <details><summary>星空與素材授權</summary><p>星空採用 XHIP 星表的5,044顆恆星，保留J2000參考星位；屬固定星區，不代表此時此地的觀測天空。</p><div class="source-links"><a href="https://github.com/ofrohn/d3-celestial#files" target="_blank" rel="noopener">星表資料</a><a href="https://github.com/Stellarium/stellarium-skycultures/blob/master/chinese/description.md" target="_blank" rel="noopener">北斗對照</a></div><p class="credit">星表轉換資料 © Olaf Frohn，BSD-3-Clause；北斗對照線 CC BY-SA 4.0；Three.js，MIT。授權全文包含於本檔。</p></details>
     <details id="reading-sources" hidden><summary>字詞參看依據</summary><div id="reading-source-links" class="source-links"></div></details>
     <img class="deity-source" src="assets/xuantian-source-nmth-2005.004.0007.jpg" alt="国立台湾历史博物馆藏《玄帝画像挂轴》原图。" hidden>

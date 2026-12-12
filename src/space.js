@@ -39,19 +39,51 @@
     const up0=mix(a.up,b.up,t),up=normalize(add(up0,scale(right,-dot(up0,right))));
     return {position:mix(a.position,b.position,t),right,up,opacity:a.opacity+(b.opacity-a.opacity)*t,theta:0};
   }
-  // Interpolate projected travel, so the return from the near plane decelerates
-  // into the reading header without a jump in apparent size.
-  function portraitReveal(start,end,cam,w,h,progress){
-    const near=readPose(cam,w,h,{x:w*.5,y:h*.49,height:Math.min(h*.57,w*1.19,480)});
-    const outgoing=progress>.66;
-    const from=outgoing?near:start,to=outgoing?end:near;
-    const u=C.clamp(outgoing?(progress-.66)/.34:progress/.54,0,1);
-    const t=u*u*(3-2*u);
+  // Interpolate the projected centre and scale, accounting for perspective.
+  function travel(from,to,cam,t,arc=0){
     const depth=p=>dot(p.position.map((v,i)=>v-cam.eye[i]),cam.forward);
     const a=depth(from),b=depth(to);
     const pose=blend(from,to,t*a/(b*(1-t)+a*t));
-    pose.position[1]+=Math.sin(Math.PI*t)*(outgoing?.06:.12);
+    pose.position[1]+=Math.sin(Math.PI*t)*arc;
     return pose;
+  }
+  // Pull in only the visible arc and a few edge layers. A pair of parallel
+  // packets changes depth order while separated, then interleaves in waves.
+  function shufflePose(poseFor,centreSlot,offset,half,t,w,h){
+    const smooth=(a,b)=>{
+      const u=C.clamp((t-a)/(b-a),0,1);
+      return u*u*(3-2*u);
+    };
+    const gather=smooth(0,.26)*(1-smooth(.74,1));
+    // Trace each final slot back to its packet, so one ordered fan comes
+    // in from the old ring and a single, reversed fan opens at the end.
+    const woven=half-offset,side=woven%2?-1:1;
+    const initial=side<0?(woven-1)/2:half+woven/2;
+    const ring=poseFor(centreSlot+(t<.5?initial-half:offset));
+    const layer=initial+(woven-initial)*smooth(.43,.51);
+    const lag=.10*(1-woven/(2*half));
+    const split=smooth(.26,.43)*(1-smooth(.50+lag,.64+lag));
+    const yaw=gather*(.3-.63*smooth(.26,.69)),pitch=.12+gather*.2;
+    const roll=side*split*.125;
+    const near=Math.max(4.7,2.57*focal(h)/w);
+    // Collapse the azimuth, so outside cards keep moving on the original
+    // arc. Establish physical clearance before neighbouring edges overlap.
+    const depth=settings.radius+(near-settings.radius)*gather;
+    const angle=Math.atan2(ring.position[0],ring.position[2]),arc=angle*(1-gather);
+    const turn=Math.atan2(-ring.right[2],ring.right[0])-angle;
+    const face=yaw+arc+turn*Math.pow(1-gather,8);
+    const faceRight=[Math.cos(face),0,-Math.sin(face)];
+    const faceUp=[Math.sin(face)*Math.sin(pitch),Math.cos(pitch),Math.cos(face)*Math.sin(pitch)];
+    const normal=cross(faceRight,faceUp);
+    const y=ring.position[1]*(1-gather)-.12*gather+.11*Math.sin(Math.PI*gather);
+    const centre=[depth*(Math.sin(yaw+arc)-Math.sin(yaw)),y,depth*(1+Math.cos(yaw+arc)-Math.cos(yaw))];
+    const gap=Math.max(.04,.32/half)*smooth(0,.09)*(1-smooth(.91,1));
+    return {
+      position:add(add(centre,scale(normal,(layer-half)*gap)),scale(add(scale(faceRight,.56),scale(faceUp,-.16)),side*split)),
+      right:add(scale(faceRight,Math.cos(roll)),scale(faceUp,Math.sin(roll))),
+      up:add(scale(faceUp,Math.cos(roll)),scale(faceRight,-Math.sin(roll))),
+      opacity:1,layerZ:Math.round(1450-10*layer)
+    };
   }
   function renderPose(p,cam,w,h){
     const f=focal(h),pos=p.position.map((v,i)=>v-(cam.eye?.[i]||0));
@@ -71,5 +103,5 @@
     return {x:point?.x??-20000,y:point?.y??-20000,depth,visible,projectedHeight:depth>.5?f*settings.cardHeight/depth:0,
       transform:'matrix3d('+m.join(',')+')'};
   }
-  window.FirstPersonSpace={settings,fieldOfView,focal,skyVector,camera,project,ringPose,readPose,blend,portraitReveal,renderPose};
+  window.FirstPersonSpace={settings,fieldOfView,focal,skyVector,camera,project,ringPose,readPose,blend,travel,shufflePose,renderPose};
 })();

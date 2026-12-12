@@ -40,9 +40,6 @@
   .footer #hint{font-size:14px;letter-spacing:.06em;line-height:1.8;padding:0;margin:0;text-align:center}
   .footer #reshuffle{font-size:14px;min-height:44px;padding:10px 12px;align-self:center;color:#8fa2ab}
   .edge-guide{display:none}
-  #sky-controls{left:var(--mobile-edge);right:var(--mobile-edge);bottom:calc(var(--mobile-bottom) + 70px);gap:10px 24px;justify-content:center;flex-wrap:wrap;font-size:14px}
-  #sky-controls p{font-size:17px;width:100%;text-align:center;margin:0}
-  #sky-controls button{min-height:44px}
   #read-card-anchor{display:block;position:absolute;pointer-events:none;visibility:hidden;left:var(--mobile-edge);top:calc(var(--mobile-top) + 16px);height:var(--read-card-height);width:calc(var(--read-card-height)*.590909)}
   #reading{left:var(--mobile-edge);right:var(--mobile-edge);top:var(--mobile-top);bottom:var(--mobile-bottom);width:auto;height:auto;max-height:none;padding:0}
   .reading-heading{height:calc(var(--read-card-height) + 32px);padding:16px 0 16px calc(var(--read-card-height)*.590909 + 22px);display:flex;flex-direction:column;justify-content:center;flex-shrink:0}
@@ -101,7 +98,6 @@
   #reading-content{padding-top:14px}#reading .poem{font-size:20px;line-height:1.75}#reading-topic{padding-bottom:16px}#reading-topic .category-poem{font-size:20px;line-height:1.7}.reading-actions{padding-top:6px}
   #ending{left:46%;right:28px;padding-top:12px}#ending .eyebrow,#ending h2,#ending-number{margin-left:0}.ending-actions{margin-top:22px;padding-top:14px}
   .footer{bottom:var(--mobile-bottom);flex-direction:row;justify-content:center;gap:28px}
-  #sky-controls{bottom:calc(var(--mobile-bottom) + 48px);gap:10px 24px}#sky-controls p{width:auto}
 }
 
 /* A new reading starts at the beginning, independently of the previous scroll anchor. */
@@ -131,4 +127,57 @@
 }
 @media(max-height:500px) and (min-width:701px) and (max-width:1000px){
   #experience[data-preparation="contemplating"] #sacred-image{top:auto;height:100%}
+}
+/* The visible card and its dedicated inspection button share one projection. */
+#inspect-card{position:absolute;z-index:1850;display:flex;align-items:flex-end;justify-content:flex-end;padding:0;cursor:zoom-in;touch-action:manipulation;border-radius:4px}
+#inspect-card svg{color:#ece2c8;background:#16232deb;border-radius:50%;padding:5px;width:25px;height:25px;transform:translate(22%,20%);box-shadow:0 0 0 1px #d6c3955e}
+#inspect-card:hover svg,#inspect-card:focus-visible svg{background:#263b47;color:#fff0c5}
+#experience:not(.viewing) #lot-view,.viewing.placing #lot-view{visibility:hidden;pointer-events:none}
+#lot-view{position:absolute;inset:0;z-index:1850;touch-action:pinch-zoom;text-align:center}
+#lot-frame{position:absolute;inset:calc(var(--mobile-top,84px) + 4px) 7% calc(var(--mobile-bottom,30px) + 88px);pointer-events:none}
+#lot-continue{position:absolute;top:var(--lot-action-y);left:50%;transform:translateX(-50%);padding:8px 12px 8px calc(12px + .22em);font-size:19px;letter-spacing:.22em;min-height:48px;min-width:96px;line-height:1.6;color:#e5d5aa}
+#lot-continue:hover{color:#fff4d5}
+.viewing .identity{opacity:.38}
+.viewing #sky{opacity:.78}
+.viewing #reading{transition:opacity .23s ease;transform:none}
+.viewing #lot-continue{animation:show-action .32s ease-out both}
+.viewing.placing #lot-continue{opacity:0;animation:none}
+@keyframes show-action{from{opacity:0}to{opacity:1}}
+#experience.viewing #ending{visibility:hidden;animation:none}
+#experience.viewing{touch-action:pinch-zoom}
+#experience.viewing #reading,#experience.revealing #reading{pointer-events:none}
+@media(max-height:500px) and (min-width:501px){
+  #lot-frame{inset:max(16px,env(safe-area-inset-top)) 22% max(16px,env(safe-area-inset-bottom)) 18%}
+  #lot-continue{top:50%;left:77%;transform:translate(-50%,-50%)}
+  .viewing .identity{visibility:hidden}
+}
+@media(prefers-reduced-motion:reduce){.viewing #lot-continue,.viewing #reading{transition:none;animation:none}}
+#experience #lot-view #storage-note{position:absolute;left:7%;right:7%;bottom:max(10px,env(safe-area-inset-bottom));margin:auto;max-width:none;font-size:13px}
+@media(max-height:500px) and (min-width:501px){
+  #experience #lot-view #storage-note{left:66%;right:5%;bottom:7%;max-height:27%;overflow:auto}
+}
+/* A single on-chart landmark stays close to the projected seven stars.
+   Keep the live hit target clear of the masthead and the device cutout. */
+#experience.look-mode{touch-action:pinch-zoom}
+.look-mode .masthead #sky-mode{color:#e2d3ad}
+.look-mode .masthead #sky-mode:after{display:none}
+.look-mode #hint{animation:leave-sky-quiet 4s both}
+@keyframes leave-sky-quiet{0%,100%{opacity:0}25%,68%{opacity:.8}}
+#experience #sky-controls{inset:0;display:block;pointer-events:none}
+#sky-controls #dipper-toggle{
+  position:absolute;transform:translate(-50%,-50%);
+  left:clamp(calc(42px + env(safe-area-inset-left)),var(--x),calc(100% - 42px - env(safe-area-inset-right)));
+  top:clamp(calc(102px + env(safe-area-inset-top)),var(--y),calc(100% - 46px - env(safe-area-inset-bottom)));
+  pointer-events:auto;width:64px;height:46px;letter-spacing:.16em;
+  font-size:16px;color:#c3b897;text-shadow:0 0 8px #02060c,0 0 2px #02060c;
+}
+#sky-controls #dipper-toggle[aria-pressed=true]{color:#eddbad}
+#sky-controls #dipper-toggle:hover{color:#fff7ce}
+#sky-controls .find:before{
+  content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;
+  border-top:1px solid;border-right:1px solid;
+  transform:translate(-50%,-50%) rotate(var(--bearing)) translateX(29px) rotate(45deg);
+}
+@media(max-height:500px){
+  #sky-controls #dipper-toggle{top:clamp(calc(86px + env(safe-area-inset-top)),var(--y),calc(100% - 42px - env(safe-area-inset-bottom)))}
 }

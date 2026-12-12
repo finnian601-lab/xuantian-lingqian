@@ -154,10 +154,27 @@ if(renderer) {
       rot.setFromAxisAngle(axis,(p.flip||0)*Math.PI);card.group.quaternion.multiply(rot);
       if(state.selectedId===p.id&&!card.texture){card.front.map=numberTexture(p.id);card.front.color.set('#ffffff');card.originalColors[2].set('#ffffff');card.texture=true;}
       const opacity=p.opacity;
-      if(Math.abs(opacity-card.opacity)>.001){
-        card.materials.forEach((material,i)=>{material.color.copy(card.originalColors[i]).multiplyScalar(Math.pow(opacity,1.25));material.envMapIntensity=[.8,.9,1][i]*opacity;});
-        card.back.specularIntensity=opacity;card.back.clearcoat=.35*opacity;
+      const fading=Math.abs(opacity-card.opacity)>.001;
+      if(fading){
+        card.edge.color.copy(card.originalColors[1]).multiplyScalar(Math.pow(opacity,1.25));
+        card.edge.envMapIntensity=.9*opacity;
+        card.front.color.copy(card.originalColors[2]).multiplyScalar(Math.pow(opacity,1.25));
+        card.front.envMapIntensity=opacity;
         card.opacity=opacity;
+      }
+      if(fading||card.compact!==state.compactLayout){
+        // The portrait arc sees almost entirely the brightest patch of sky.
+        // Keep the metal reflective but temper the broad white lacquer sheen.
+        card.compact=state.compactLayout;
+        if(card.compact)card.back.color.setRGB(.96,.87,.76);
+        else card.back.color.copy(card.originalColors[0]);
+        card.back.color.multiplyScalar(Math.pow(opacity,1.25));
+        card.back.specularIntensity=(card.compact ? .24 : 1)*opacity;
+        card.back.clearcoat=(card.compact ? .12 : .35)*opacity;
+        card.back.roughness=card.compact ? .46 : .48;
+        card.back.clearcoatRoughness=card.compact ? .29 : .36;
+        card.back.envMapIntensity=(card.compact ? .42 : .8)*opacity;
+        card.edge.roughness=card.compact ? .35 : .4;
       }
       card.back.emissive.set(opacity<.999?'#1d2d3c':'#42647a');card.back.emissiveIntensity=opacity<.999?.14*(1-opacity):(p.hover||0)*.12;
     }
@@ -175,7 +192,7 @@ if(renderer) {
   }
   window.materialState=()=>({ready:!failed&&renderCount>0,three:THREE.REVISION,renderer:'WebGL2',cards:decks.size,visible:[...decks.values()].filter(c=>c.group.visible).length,
     renderCount,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,textureCount:renderer.info.memory.textures,
-    lighting:'fixed-soft-key-and-paired-reflections-v2',frontDesign:'paper-and-vertical-poem-v2',backDesign:window.cardBackStudy,pixelRatio:renderer.getPixelRatio(),selectedId:lastSnapshot?.selectedId,phase:lastSnapshot?.phase,
+    lighting:lastSnapshot?.compactLayout?'compact-lacquer-v1':'fixed-soft-key-and-paired-reflections-v2',frontDesign:'paper-and-vertical-poem-v2',backDesign:window.cardBackStudy,pixelRatio:renderer.getPixelRatio(),selectedId:lastSnapshot?.selectedId,phase:lastSnapshot?.phase,
     models:[...decks.values()].filter(c=>c.group.visible).map(c=>({id:c.id,position:c.group.position.toArray(),quaternion:c.group.quaternion.toArray(),opacity:c.opacity,bounds:projectedBounds(c.group)}))});
   installTextures=(c,ctx)=>{
     if(failed)return;
